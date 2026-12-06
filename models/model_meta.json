@@ -1,0 +1,80 @@
+{
+  "model": "xgboost",
+  "threshold": 0.53,
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "cv_results": {
+    "cv_roc_auc": {
+      "xgboost": 0.8463,
+      "logistic_regression": 0.846,
+      "random_forest": 0.8453
+    },
+    "cv_pr_auc": {
+      "xgboost": 0.6669,
+      "logistic_regression": 0.6601,
+      "random_forest": 0.6536
+    },
+    "cv_recall": {
+      "xgboost": 0.7833,
+      "logistic_regression": 0.8013,
+      "random_forest": 0.7619
+    },
+    "cv_f1": {
+      "xgboost": 0.6345,
+      "logistic_regression": 0.6282,
+      "random_forest": 0.6323
+    }
+  },
+  "test_metrics": {
+    "test_roc_auc": 0.8437,
+    "test_pr_auc": 0.6596,
+    "test_recall": 0.7594,
+    "test_precision": 0.5318,
+    "test_f1": 0.6256,
+    "threshold": 0.53,
+    "test_net_saving_gbp": 15900.0,
+    "test_net_saving_offer_everyone_gbp": -14350.0,
+    "test_customers": 1409,
+    "test_churners": 374,
+    "true_positives": 284,
+    "false_positives": 250,
+    "false_negatives": 90,
+    "true_negatives": 785
+  },
+  "top_drivers": {
+    "Contract_Month-to-month": 0.654699981212616,
+    "tenure": 0.44209998846054077,
+    "MonthlyCharges": 0.28529998660087585,
+    "OnlineSecurity_No": 0.2639000117778778,
+    "TotalCharges": 0.23739999532699585,
+    "InternetService_Fiber optic": 0.20309999585151672,
+    "TechSupport_No": 0.1940000057220459,
+    "Contract_Two year": 0.18039999902248383,
+    "PaymentMethod_Electronic check": 0.1695999950170517,
+    "MultipleLines_No": 0.11349999904632568
+  },
+  "business_assumptions": {
+    "offer_cost_gbp": 50,
+    "customer_value_gbp": 500,
+    "save_rate": 0.3
+  }
+}
